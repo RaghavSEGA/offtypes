@@ -1,4 +1,3 @@
-// name, type, set, image path
 const cards = [
   ["Wormadam", "Fighting", "Fates Collide", "xy/xy10/44"],
   ["Wormadam", "Metal", "Fates Collide", "xy/xy10/59"],
