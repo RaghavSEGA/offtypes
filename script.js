@@ -9,8 +9,8 @@ for (const t of unique(cards.map(card => card[1]))) {
   type.add(new Option(t));
 }
 
-function cardHtml([name, type, set, path]) {
-  const image = `https://assets.tcgdex.net/en/${path}/high.webp`;
+function cardHtml([name, type, set, path, link]) {
+  const image = link || `https://assets.tcgdex.net/en/${path}/high.webp`;
   const number = path.split("/").pop();
   return `
     <a href="${image}" target="_blank">
