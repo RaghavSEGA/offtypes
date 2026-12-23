@@ -1,3 +1,4 @@
+// name, type, set, image path
 const cards = [
   ["Wormadam", "Fighting", "Fates Collide", "xy/xy10/44"],
   ["Wormadam", "Metal", "Fates Collide", "xy/xy10/59"],
@@ -133,7 +134,6 @@ const cards = [
   ["Kingdra", "Dragon", "Primal Clash", "xy/xy5/107"],
   ["Kingdra", "Dragon", "Primal Clash", "xy/xy5/108"],
   ["Empoleon", "Metal", "Forbidden Light", "sm/sm6/81"],
-  ["Nidoking", "Darkness", "151", "sv/sv03.5/034"],
   ["Nidoking", "Fighting", "Plasma Freeze", "bw/bw9/58"],
   ["Starmie", "Psychic", "Brilliant Stars", "swsh/swsh9/055"],
   ["Starmie", "Psychic", "Team Up", "sm/sm9/65"],
@@ -155,6 +155,7 @@ const cards = [
   ["Vaporeon", "Water", "SWSH Black Star Promos", "swsh/swshp/SWSH072"],
   ["Galarian Darmanitan", "Fire", "Darkness Ablaze", "swsh/swsh3/28"],
   ["Orbeetle", "Psychic", "Battle Styles", "swsh/swsh5/65"],
+  ["Team Rocket's Orbeetle", "Psychic", "Destined Rivals", "sv/sv10/089"],
   ["Shiftry", "Darkness", "Next Destinies", "bw/bw4/72"],
   ["Shiftry", "Darkness", "BREAKpoint", "xy/xy9/73"],
   ["Shiftry", "Darkness", "Evolving Skies", "swsh/swsh7/97"],
@@ -170,6 +171,7 @@ const cards = [
   ["Corviknight", "Metal", "Sword &amp; Shield", "swsh/swsh1/135"],
   ["Corviknight", "Metal", "Paldea Evolved", "sv/sv02/148"],
   ["Corviknight", "Metal", "Fusion Strike", "swsh/swsh8/190"],
+  ["Hop's Corviknight", "Metal", "Journey Together", "sv/sv09/108"],
   ["Gastrodon", "Fighting", "Crimson Invasion", "sm/sm4/54"],
   ["Gastrodon", "Fighting", "Lost Origin", "swsh/swsh11/102"],
   ["Gastrodon", "Fighting", "Surging Sparks", "sv/sv08/107"],
