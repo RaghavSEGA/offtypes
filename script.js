@@ -5,6 +5,9 @@ const gallery = document.querySelector("#gallery");
 
 const unique = list => [...new Set(list)].sort();
 
+// "Hop's Corviknight" -> "Corviknight", so trainers' Pokémon share a heading
+const pokemon = card => card[0].replace(/^.+'s /, "");
+
 for (const t of unique(cards.map(card => card[1]))) {
   type.add(new Option(t));
 }
@@ -15,7 +18,7 @@ function cardHtml([name, type, set, path, link]) {
   return `
     <a href="${image}" target="_blank">
       <img src="${image}" alt="${name}" loading="lazy">
-      ${type}<br>${set} ${number}
+      ${name.includes("'s ") ? `<b>${name}</b><br>` : ""}${type}<br>${set} ${number}
     </a>`;
 }
 
@@ -26,10 +29,10 @@ function render() {
   );
 
   count.textContent = shown.length ? `${shown.length} of ${cards.length} cards` : "No cards found";
-  gallery.innerHTML = unique(shown.map(card => card[0])).map(name => `
+  gallery.innerHTML = unique(shown.map(pokemon)).map(name => `
     <section>
       <h2>${name}</h2>
-      <div class="cards">${shown.filter(card => card[0] === name).map(cardHtml).join("")}</div>
+      <div class="cards">${shown.filter(card => pokemon(card) === name).map(cardHtml).join("")}</div>
     </section>`).join("");
   scrollTo(0, 0);
 }
